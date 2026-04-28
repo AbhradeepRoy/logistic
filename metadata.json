@@ -1,0 +1,6 @@
+{
+  "name": "NexAlloc AI",
+  "description": "Next-generation Smart Resource Allocation platform featuring AI-powered predictive analytics, real-time geo-visualization, and dynamic priority management for critical infrastructure and emergency services.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI-driven demand forecasting", "Real-time resource tracking", "Dynamic priority engine", "Emergency crisis mode"]
+}
